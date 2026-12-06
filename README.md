@@ -10,7 +10,7 @@ An end-to-end business analytics capstone examining nearly **100,000 real Brazil
 
 ### 📖 Read the Full Project Breakdown on Substack
 * **Part 1 (Technical Workflow):** [How We Cleaned, Modeled, and Connected 100,000 E-Commerce Orders Across 4 Data Tools](https://ilyasbalogun.substack.com/p/how-we-cleaned-modeled-and-connected?r=6lp9v6)
-* **Part 2 (Business Findings & Verdict):** *[Add Part 2 Substack URL right after publishing]*
+* **Part 2 (Business Findings & Verdict):** *[The Results from Nearly 100,000 Real E-commerce Orders](https://ilyasbalogun.substack.com/p/the-results-from-nearly-100000-real?r=6lp9v6&utm_campaign=post&utm_medium=web)*
 
 
 
